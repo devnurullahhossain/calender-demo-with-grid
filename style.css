@@ -1,0 +1,37 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+*,
+::before,
+::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Roboto", sans-serif;
+  background: hsl(210deg 15% 6%);
+
+  display: flex;
+  justify-content: center;
+}
+
+.calender {
+  width: 340px;
+  max-width: 100%;
+  padding: 4px;
+  border: 1px solid hsl(210deg 10% 40%);
+  border-radius: 8px;
+  list-style-type: none;
+  display: grid;
+  gap: 4px;
+  grid-template-columns: repeat(7, 1fr);
+}
+.day {
+  display: grid;
+  place-content: center;
+  border: 2px solid hsl(210deg 8% 50%);
+  border-radius: 4px;
+  color: white;
+  font-weight: 700;
+  aspect-ratio: 1 / 1;
+}
